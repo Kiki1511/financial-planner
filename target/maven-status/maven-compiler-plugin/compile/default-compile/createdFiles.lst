@@ -1,0 +1,17 @@
+com\example\financialplanner\controller\AddIncomeServlet.class
+com\mycompany\financialplannersimple\resources\JakartaEE10Resource.class
+com\example\financialplanner\model\FinancialGoal.class
+com\example\financialplanner\model\User.class
+com\example\financialplanner\controller\AddExpenseServlet.class
+com\example\financialplanner\dao\TransactionDAO.class
+com\example\financialplanner\controller\LoginServlet.class
+com\example\financialplanner\service\AuthService.class
+com\example\financialplanner\model\Category.class
+com\example\financialplanner\model\Transaction.class
+com\example\financialplanner\dao\CategoryDAO.class
+com\example\financialplanner\controller\RegistrationServlet.class
+com\example\financialplanner\dao\BaseDAO.class
+com\example\financialplanner\service\AuthServiceImpl.class
+com\example\financialplanner\service\FinanceService.class
+com\example\financialplanner\dao\UserDAO.class
+com\mycompany\financialplannersimple\JakartaRestConfiguration.class
